@@ -2,7 +2,7 @@ export interface LinkItem {
   id: string;
   name: string;
   url: string;
-  iconName: 'MessageCircle' | 'Home' | 'FileText' | 'Instagram' | 'AtSign';
+  iconName: 'MessageCircle' | 'Home' | 'FileText' | 'Instagram' | 'AtSign' | 'Naver';
 }
 
 export const links: LinkItem[] = [
@@ -17,6 +17,12 @@ export const links: LinkItem[] = [
     name: '홈페이지 방문하기',
     url: 'https://vita-hani.com',
     iconName: 'Home',
+  },
+  {
+    id: 'naver',
+    name: '네이버 플레이스',
+    url: 'https://naver.me/FUhCH8C2',
+    iconName: 'Naver',
   },
   {
     id: 'blog',

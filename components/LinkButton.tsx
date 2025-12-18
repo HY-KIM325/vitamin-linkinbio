@@ -1,6 +1,7 @@
 'use client';
 
 import { MessageCircle, Home, FileText, Instagram, AtSign } from 'lucide-react';
+import NaverIcon from './NaverIcon';
 import { LinkItem } from '@/lib/data';
 import { trackLinkClick } from '@/lib/analytics';
 
@@ -10,6 +11,7 @@ const iconMap = {
   FileText,
   Instagram,
   AtSign,
+  Naver: NaverIcon,
 };
 
 interface LinkButtonProps {
